@@ -2,14 +2,14 @@
 
 A complete machine learning project that uses a Convolutional Neural Network (CNN) to recognize handwritten digits from the MNIST dataset. This project includes a training pipeline, a prediction script for custom images, and an interactive Streamlit GUI.
 
-## 🚀 Features
+##  Features
 - **CNN Model**: Achieves ~99% accuracy on the MNIST dataset.
 - **Interactive GUI**: Draw digits directly and get real-time predictions.
 - **Custom Prediction**: Test the model with your own JPG/PNG images.
 - **Visual Analytics**: View training history (accuracy/loss) and confusion matrix.
 - **Preprocessing Pipeline**: Automatic grayscaling, resizing, and normalization.
 
-## 📁 Project Structure
+##  Project Structure
 ```text
 handwritten-digit-recognition/
 ├── data/               # MNIST dataset storage
@@ -23,7 +23,7 @@ handwritten-digit-recognition/
 └── README.md          # Documentation
 ```
 
-## 🛠️ Installation
+## Installation
 
 1. **Clone or Download** this project.
 2. **Install Dependencies**:
@@ -31,7 +31,7 @@ handwritten-digit-recognition/
    pip install -r requirements.txt
    ```
 
-## 🏃 Instructions to Run
+##  Instructions to Run
 
 ### 1. Train the Model
 Run the following command to download the MNIST dataset and train the CNN:
@@ -52,20 +52,20 @@ You can also predict a single image from the command line:
 python predict.py --image path/to/your_image.png
 ```
 
-## 📊 Model Performance
+##  Model Performance
 - **Training Accuracy**: ~99%+
 - **Validation Accuracy**: ~99%
 - **Loss**: Categorical Crossentropy
 
 Check `images/training_history.png` and `images/confusion_matrix.png` after training for visual insights.
 
-## 🌍 Real-World Applications
+##  Real-World Applications
 - **Automated Mail Sorting**: Reading ZIP codes on envelopes.
 - **Bank Check Processing**: Reading amounts and account numbers.
 - **Digitizing Handwritten Documents**: Transforming paper-based records into digital data.
 - **Form Processing**: Extracting numerical data from filled forms.
 
-## 🎓 Viva/Portfolio Highlights
+## Highlights
 - **Architecture**: Explained Conv2D, MaxPooling, Dropout, and Dense layers.
 - **Regularization**: Use of Dropout to prevent overfitting.
 - **Activation**: ReLU for hidden layers and Softmax for the output layer.
